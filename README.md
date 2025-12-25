@@ -1,3 +1,5 @@
+<img width="1010" height="747" alt="image" src="https://github.com/user-attachments/assets/51654465-e789-48db-a0e6-61bfddcf27b3" />
+
 # 🚀 Python实战：打造高效Excel转JSON配置工具 (基于PyQt5 + Calamine)
 
 在数据处理和配置管理中，我们经常需要将 Excel 表格数据转换为 JSON 格式。虽然 Python 有很多库可以处理 Excel（如 pandas, openpyxl），但在面对非技术用户或需要频繁调整字段映射的场景时，一个可视化的桌面工具会大大提高效率。
